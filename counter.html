@@ -1,0 +1,21 @@
+
+<html>
+<head>
+  <title>Counter App</title>
+</head>
+<body>
+
+  <h2>Counter: <span id="count">0</span></h2>
+  <button onclick="increment()">Click Me</button>
+
+  <script>
+    let counter = 0;
+
+    function increment() {
+      counter++;
+      document.getElementById("count").textContent = counter;
+    }
+  </script>
+
+</body>
+</html>
